@@ -1,0 +1,6 @@
+{
+  "name": "Monir Rouissi — Software Engineer Portfolio",
+  "description": "Redesigned dark-mode software engineering portfolio for Monir Rouissi featuring selected enterprise systems, a dedicated GitHub projects archive (/projects), and interactive builds lab (/builds).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
